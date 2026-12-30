@@ -46,10 +46,10 @@ The Electricity Billing System helps manage customer information, electricity co
    
 No.   Stakeholder         Role and Responsibility
 
-1      Admin             Manage users, products and billing records.
+1      Admin :          Manage users, products and billing records.
 
-2      Shopkeeper        Manage shop operations and sales.
+2      Shopkeeper:        Manage shop operations and sales.
 
-3      Cashier           Generate bills and accept payments.
+3      Cashier :          Generate bills and accept payments.
 
-4      Customer           Purchase products and receive bills.
+4      Customer :          Purchase products and receive bills.
