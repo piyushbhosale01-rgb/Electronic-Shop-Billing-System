@@ -45,6 +45,7 @@ The Electricity Billing System helps manage customer information, electricity co
 8. Stakeholder Identification
    
 No.   Stakeholder         Role and Responsibility
+
 1      Admin             Manage users, products and billing records.
 
 2      Shopkeeper        Manage shop operations and sales.
