@@ -41,3 +41,11 @@ The Electricity Billing System is developed to manage electricity bills and cust
 - 
 7. Conclusion :
 The Electricity Billing System helps manage customer information, electricity consumption, and bill payments. Through this project, students learn Agile methodology, teamwork, GitHub, and version control.
+
+8. Stakeholder Identification
+   
+No.   Stakeholder         Role and Responsibility
+1      Admin             Manage users, products and billing records.
+2      Shopkeeper        Manage shop operations and sales.
+3      Cashier           Generate bills and accept payments.
+4      Customer           Purchase products and receive bills.
